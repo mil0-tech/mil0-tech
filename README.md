@@ -3,5 +3,5 @@
 I am a second-semester BTech CSE(AI) student at KCCITM. 
 
 ### What I'm up to:
-* 💻 Currently learning: C | C++ | HTML
+* 💻 Currently learning: C++ | HTML | Git & Github
 * 🚀 Goals: Building a solid foundation in software development and AI.
