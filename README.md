@@ -1,6 +1,6 @@
-# Hi there, I'm Parth!
+# Hi there, I'm Parth
 
-I am a second-semester BTech CSE(AI) student at KCCITM (Greater Noida, India). 
+I am a second-year BTech CSE(AI) student at KCCITM. 
 
 ### What I'm up to:
 * 💻 Currently learning: Java | Git & Github | Linux(Ubuntu)
@@ -8,4 +8,4 @@ I am a second-semester BTech CSE(AI) student at KCCITM (Greater Noida, India).
 * 🚀 Goals: Building a solid foundation in software development and AI.
 
 ### Aside from Development:
-* I'm also learning Japanese.
+* Preparing for JLPT N4.
